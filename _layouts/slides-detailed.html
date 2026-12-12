@@ -1,0 +1,38 @@
+---
+layout: single
+show_meta: false
+---
+
+{% if page.caption %}
+<p>{{ page.caption }}</p>
+{% endif %}
+
+<div class="slides-detailed">
+
+{% for slide in page.slides %}
+
+  {% assign figure = site.figure | find_exp: "item", "item.image_url contains slide" %}
+
+  {% if figure %}
+
+  <section style="margin-bottom: 35px; border-bottom: 1px solid #ddd; padding-bottom: 25px;">
+
+    <h2>{{ forloop.index }}. {{ figure.title }}</h2>
+
+    <a href="{{ figure.url | relative_url }}">
+      <img
+        src="{{ figure.image_url | relative_url }}"
+        alt="{{ figure.title | escape }}"
+        style="max-width: 100%; height: auto; max-height: 450px; object-fit: contain; display: block; margin: 20px auto;"
+      >
+    </a>
+
+    <p>{{ figure.caption }}</p>
+
+  </section>
+
+  {% endif %}
+
+{% endfor %}
+
+</div>
