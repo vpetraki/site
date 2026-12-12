@@ -1,4 +1,3 @@
-
 ---
 layout: slides
 title: Η εξέλιξη της διάδρασης από τις φορητές συσκευές στα smartphones και smartwatches
