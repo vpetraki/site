@@ -1,4 +1,3 @@
-
 ---
 title: Η εξέλιξη της διάδρασης από το smartphone στο smartwatch
 image_url: /images/A_diadrasi_sygxroni1.jpg
