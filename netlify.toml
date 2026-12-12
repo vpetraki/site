@@ -1,5 +1,4 @@
 
-# netlify.toml
 [build]
 command = "git submodule update --init --remote images _figure && jekyll build"
 publish = "_site"
